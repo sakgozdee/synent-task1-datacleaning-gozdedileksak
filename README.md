@@ -123,14 +123,14 @@ Each column was handled with a different method, chosen by how much data was mis
 ```
 .
 ├── README.md
-├── synent-task1-titanic-data-cleaning.ipynb   # full step-by-step notebook
+├── synent_task1_titanic_data_cleaning.ipynb   # full step-by-step notebook
 ├── titanic_raw.csv                            # original data
 └── titanic_clean.csv                          # cleaned data
 ```
 
 ## How to Run
 
-1. Open `synent-task1-titanic-data-cleaning.ipynb` in Google Colab (or Jupyter Notebook).
+1. Open `synent_task1_titanic_data_cleaning.ipynb` in Google Colab (or Jupyter Notebook).
 2. Run all cells in order (Runtime > Run all). The notebook loads the data directly from the URL above, so no manual upload is needed.
 
 ## Tools
